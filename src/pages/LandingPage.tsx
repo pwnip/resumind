@@ -922,10 +922,6 @@ export default function LandingPage({ user }: { user: FirebaseUser | null }) {
             <a href="https://github.com/pwnip" target="_blank" rel="noopener noreferrer" className="dark:text-neutral-300 text-slate-600 hover:text-[#f95b16] dark:hover:text-[#f95b16] transition-colors font-semibold">
               GitHub
             </a>
-            <span className="dark:text-neutral-700 text-slate-300">•</span>
-            <a href="mailto:contato@resumind.site" className="dark:text-neutral-300 text-slate-600 hover:text-[#f95b16] dark:hover:text-[#f95b16] transition-colors font-semibold">
-              contato@resumind.site
-            </a>
           </div>
         </div>
       </footer>
